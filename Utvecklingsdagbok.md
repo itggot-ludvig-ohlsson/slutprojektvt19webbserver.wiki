@@ -1,11 +1,29 @@
 # Utvecklingsdagbok
+## 2019-04-25
+### Vad jag har gjort
+- Beskrivit en del av arkitekturen
+- Lagt till bios/about-me:s till varje användares sida som kan redigeras
+- Lagt till info om varje sub som kan redigeras
+- Sida för att skapa nya posts
+- Förberett för systemet för postning
+- Ändrad layout när man är inloggad:
+  - Istället för register & login länkar visas länkar till ens profil och en logga ut knapp i den högra navbaren
+- Utloggning
+- (CSS)
+
+### Vilka problem jag haft
+Hade problem med CSS:n för grid:en på subs, men kunde inte snabbt komma på hur jag skulle fixa det så jag valde att arbeta med andra saker istället tills jag har tid att fixa det.
+
+### Vad jag ska göra nästa gång
+Göra så att posts fungerar.
+
 ## 2019-04-11
 ### Vad jag har gjort
 - Basic profilsidor
 - Basic subs
 - Lista av subs man kan klicka på för att gå till dem
 - Ägare av subs
-(- Bättre & mer CSS)
+- (Bättre & mer CSS)
 
 ### Vilka problem jag haft
 Visste inte hur jag skulle få ID:t från en nyss tillagd rad i SQL, så sökte upp det och hittade att man kunde använda sig av sqlite_sequence för att få det.
