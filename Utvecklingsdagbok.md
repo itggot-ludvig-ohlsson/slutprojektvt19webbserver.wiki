@@ -1,4 +1,17 @@
 # Utvecklingsdagbok
+## 2019-05-02
+### Vad jag har gjort
+- (Hemma dagen innan fixade jag så att posts fungerade)
+- Gjorde det möjligt att upvota och downvota posts (rösta)
+- Alla posts syns nu också på index sidan
+- Gjorde det möjligt att radera posts
+
+### Vilka problem jag haft
+Hade problem med att få in UTF-8 symboler, men efter att ha försökt i en halvtimme utan att få det att fungera valde jag att istället bara använda vanlig text.
+
+### Vad jag ska göra nästa gång
+Finns ingen nästa gång, men jag ska finslipa hemsidan (bl.a. fixa redigering av posts) och skapa ER-diagram hemma.
+
 ## 2019-04-25
 ### Vad jag har gjort
 - Beskrivit en del av arkitekturen
