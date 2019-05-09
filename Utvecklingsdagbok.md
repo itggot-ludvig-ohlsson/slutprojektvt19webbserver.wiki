@@ -1,4 +1,14 @@
 # Utvecklingsdagbok
+## 2019-05-09
+### Vad jag har gjort
+Jag har dokumenterat alla routes och en del av Model.
+
+### Vilka problem jag haft
+Tog lite tid att förstå hur man skulle dokumentera. Kollade i exemplen för att lära mig.
+
+### Vad jag ska göra nästa gång
+Vet inte vad som är planerat, men jag kommer fortsätta med dokumentationen antingen då eller hemma.
+
 ## 2019-05-02
 ### Vad jag har gjort
 - (Hemma dagen innan fixade jag så att posts fungerade)
@@ -10,7 +20,7 @@
 Hade problem med att få in UTF-8 symboler, men efter att ha försökt i en halvtimme utan att få det att fungera valde jag att istället bara använda vanlig text.
 
 ### Vad jag ska göra nästa gång
-Finns ingen nästa gång, men jag ska finslipa hemsidan (bl.a. fixa redigering av posts) och skapa ER-diagram hemma.
+Finns ingen nästa gång förutom komplettering, men jag ska finslipa hemsidan (bl.a. fixa redigering av posts) och skapa ER-diagram hemma.
 
 ## 2019-04-25
 ### Vad jag har gjort
