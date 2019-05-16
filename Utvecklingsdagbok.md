@@ -1,4 +1,17 @@
 # Utvecklingsdagbok
+## 2019-05-16
+### Vad jag har gjort
+- Gjort klart dokumentationen
+- (Bytt namn på 'db.rb' till 'model.rb')
+- Förbättrat user input checks så att man inte längre kan skapa användare/subs/posts/etc. utan namn/lösenord/etc.
+- Dubbla lösenordsfält för registrering
+
+### Vilka problem jag haft
+Visste inte hur jag skulle kontrollera att användaren inte skapar användarnamn/subs/etc. som är tomma eller bara har mellanrum på ett bra sätt så sökte upp hur man gjorde det.
+
+### Vad jag ska göra nästa gång
+Antagligen kommer jag förbättra user input ännu mer så att man inte kan registrera en användare med samma användarnamn som en som redan existerar. Jag kommer också att fixa till ER diagrammet.
+
 ## 2019-05-09
 ### Vad jag har gjort
 Jag har dokumenterat alla routes och en del av Model.
