@@ -1,4 +1,9 @@
 # Utvecklingsdagbok
+## 2019-05-23 (sista lektionen)
+### Vad jag har gjort
+- Förbättrat error handling (användarvänligt error om man försöker registrera en användare som redan finns)
+- Fixat ER diagram
+
 ## 2019-05-16
 ### Vad jag har gjort
 - Gjort klart dokumentationen
